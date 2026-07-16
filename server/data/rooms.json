@@ -1,0 +1,74 @@
+[
+  {
+    "id": "room-courtyard",
+    "name": "Courtyard Room",
+    "tagline": "Where mornings begin with birdsong",
+    "type": "Standard",
+    "price": 4200,
+    "capacity": 2,
+    "sizeSqft": 280,
+    "bedType": "1 King Bed",
+    "rating": 4.6,
+    "reviews": 128,
+    "description": "A warm, wood-panelled retreat overlooking the inner courtyard. Soft ivory linens, brass reading lamps, and a private sit-out where the morning light filters through a hand-carved jali screen.",
+    "amenities": ["Free Wi-Fi", "Courtyard view", "Rain shower", "Mini bar", "Air conditioning", "Work desk"],
+    "images": [
+      "https://images.unsplash.com/photo-1702255489644-392758161f1f?auto=format&fit=crop&w=1400&q=80",
+      "https://images.unsplash.com/photo-1755613708939-d572099433ab?auto=format&fit=crop&w=1400&q=80"
+    ]
+  },
+  {
+    "id": "room-jali-loft",
+    "name": "Jali Loft",
+    "tagline": "Latticed light, double height calm",
+    "type": "Deluxe",
+    "price": 6800,
+    "capacity": 2,
+    "sizeSqft": 380,
+    "bedType": "1 King Bed + Daybed",
+    "rating": 4.8,
+    "reviews": 96,
+    "description": "A double-height loft where a full-wall stone jali filters the city into soft geometric light. Teak flooring, a sunken reading nook, and skyline views come standard.",
+    "amenities": ["Free Wi-Fi", "City skyline view", "Soaking tub", "Nespresso machine", "Air conditioning", "Reading nook"],
+    "images": [
+      "https://images.unsplash.com/photo-1755613708939-d572099433ab?auto=format&fit=crop&w=1400&q=80",
+      "https://images.unsplash.com/photo-1758193783649-13371d7fb8dd?auto=format&fit=crop&w=1400&q=80"
+    ]
+  },
+  {
+    "id": "room-teak-suite",
+    "name": "Teak Suite",
+    "tagline": "A private wing of your own",
+    "type": "Suite",
+    "price": 11500,
+    "capacity": 3,
+    "sizeSqft": 560,
+    "bedType": "1 King Bed + Living Area",
+    "rating": 4.9,
+    "reviews": 74,
+    "description": "A separate living room, a dressing alcove, and a private balcony facing the pool. Dark teak furniture is set against ivory walls, with copper fixtures throughout.",
+    "amenities": ["Free Wi-Fi", "Pool-facing balcony", "Living area", "Butler service", "Air conditioning", "Bathtub + rain shower"],
+    "images": [
+      "https://images.unsplash.com/photo-1758448756167-88dc934c58e4?auto=format&fit=crop&w=1400&q=80",
+      "https://images.unsplash.com/photo-1702255489644-392758161f1f?auto=format&fit=crop&w=1400&q=80"
+    ]
+  },
+  {
+    "id": "room-haveli-suite",
+    "name": "Haveli Presidential Suite",
+    "tagline": "The whole top floor, quietly",
+    "type": "Presidential",
+    "price": 21000,
+    "capacity": 4,
+    "sizeSqft": 950,
+    "bedType": "2 King Beds + Dining Area",
+    "rating": 5.0,
+    "reviews": 31,
+    "description": "The entire top floor corner: a private dining table, a study, and a wraparound terrace looking over the courtyard fountain and the pool below. Reserved for those who want the whole house to themselves.",
+    "amenities": ["Free Wi-Fi", "Private terrace", "Dining area", "24-hr butler", "Air conditioning", "Jacuzzi"],
+    "images": [
+      "https://images.unsplash.com/photo-1758192838598-a1de4da5dcaf?auto=format&fit=crop&w=1400&q=80",
+      "https://images.unsplash.com/photo-1758193783649-13371d7fb8dd?auto=format&fit=crop&w=1400&q=80"
+    ]
+  }
+]

@@ -1,0 +1,34 @@
+[
+  {
+    "id": "24d62826-f2fd-4a9b-b99c-5d16fc2d75d9",
+    "name": "pratik",
+    "email": "pratiksalve@gmail.com",
+    "phone": "7666918601",
+    "password": "$2a$10$GmEIyCyYucZ8T4RTh1CSyO.1nB588rCdlla8NR63ps.99t3NhPYz.",
+    "createdAt": "2026-07-12T19:10:45.344Z"
+  },
+  {
+    "id": "f041ce03-c0ff-41e9-be52-faf722987e32",
+    "name": "Pratik salve",
+    "email": "pratikmarotisalve15@gmail.com",
+    "phone": "+917666918601",
+    "password": "$2a$10$o0O2a4x/3lDoJ50YQyB5feANrqkG6nR.J1nNMk/vV7ztsn4sW0Jii",
+    "createdAt": "2026-07-12T19:18:00.169Z"
+  },
+  {
+    "id": "1e98169b-0242-4c18-ab81-f0f12ebeddbf",
+    "name": "geeta salve",
+    "email": "geetasalve4@gmail.com",
+    "phone": "+917666918601",
+    "password": "$2a$10$LfwUkdA122wNUJM7KW60S.SBHodGcVxhMmxOtEAPQRnn9Goa.j6qW",
+    "createdAt": "2026-07-12T19:18:30.268Z"
+  },
+  {
+    "id": "22fe8b4a-7390-41ff-9485-06dad9c9c8bd",
+    "name": "sayali potbhare",
+    "email": "sayalipotbhare15@gmail.com",
+    "phone": "8669114904",
+    "password": "$2a$10$Wo3X7.hcJBkbg2FCxmp5R.nMwxO1z4QRe8De2PSNbyacwHf3XCsye",
+    "createdAt": "2026-07-12T19:48:28.869Z"
+  }
+]

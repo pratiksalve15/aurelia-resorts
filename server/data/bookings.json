@@ -1,0 +1,36 @@
+[
+  {
+    "id": "776c9812-84cb-48fd-9e15-e396ac2e8ccb",
+    "userId": "24d62826-f2fd-4a9b-b99c-5d16fc2d75d9",
+    "roomId": "room-courtyard",
+    "roomName": "Courtyard Room",
+    "checkIn": "2026-07-13",
+    "checkOut": "2026-07-15",
+    "nights": 2,
+    "guests": 1,
+    "pricePerNight": 4200,
+    "totalPrice": 8400,
+    "guestName": "pratik",
+    "guestEmail": "pratiksalve@gmail.com",
+    "guestPhone": "7666918601",
+    "status": "confirmed",
+    "createdAt": "2026-07-12T19:11:08.996Z"
+  },
+  {
+    "id": "290249ed-3631-42d0-803d-af8cc4794b5b",
+    "userId": "22fe8b4a-7390-41ff-9485-06dad9c9c8bd",
+    "roomId": "room-courtyard",
+    "roomName": "Courtyard Room",
+    "checkIn": "2026-07-17",
+    "checkOut": "2026-07-19",
+    "nights": 2,
+    "guests": 1,
+    "pricePerNight": 4200,
+    "totalPrice": 8400,
+    "guestName": "sayali potbhare",
+    "guestEmail": "sayalipotbhare15@gmail.com",
+    "guestPhone": "8669114904",
+    "status": "confirmed",
+    "createdAt": "2026-07-16T06:09:41.882Z"
+  }
+]

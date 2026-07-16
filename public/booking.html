@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Book your stay — Aurelia Resorts</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<nav class="nav nav-solid">
+  <div class="container nav-inner">
+    <a href="index.html" class="brand">
+      <svg viewBox="0 0 24 24"><path d="M12 2 L12 22 M2 12 L22 12 M5 5 L19 19 M19 5 L5 19" stroke="currentColor" stroke-width="1.3" fill="none"/><circle cx="12" cy="12" r="7" stroke="currentColor" stroke-width="1.3" fill="none"/></svg>
+      Aurelia Resorts
+    </a>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="rooms.html">Rooms</a></li>
+      <li><a href="index.html#gallery">Gallery</a></li>
+      <li><a href="index.html#contact">Contact</a></li>
+    </ul>
+    <div class="nav-cta">
+      <a href="dashboard.html" data-account-link class="account-link">Log in</a>
+    </div>
+    <button class="nav-toggle" aria-label="Menu">
+      <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
+    </button>
+  </div>
+</nav>
+
+<header class="page-header" style="padding-bottom:60px;">
+  <div class="jali-texture" style="opacity:0.15;"></div>
+  <div class="container" style="position:relative;">
+    <div class="eyebrow">Almost there</div>
+    <h1 id="booking-title" style="font-size:clamp(30px,4vw,46px);">Complete your booking</h1>
+  </div>
+</header>
+
+<section class="section" style="padding-top:60px;">
+  <div class="container booking-layout">
+
+    <div class="booking-card reveal in-view">
+      <h3>Your stay</h3>
+      <form id="booking-form">
+        <div class="field-row">
+          <div class="field">
+            <label for="checkin">Check-in</label>
+            <input type="date" id="checkin" required>
+          </div>
+          <div class="field">
+            <label for="checkout">Check-out</label>
+            <input type="date" id="checkout" required>
+          </div>
+        </div>
+        <div class="field">
+          <label for="guests">Guests</label>
+          <select id="guests"></select>
+        </div>
+
+        <div id="availability-msg" class="form-msg"></div>
+
+        <h3 style="margin-top:10px;">Guest details</h3>
+        <div class="field">
+          <label for="guestName">Full name</label>
+          <input type="text" id="guestName" placeholder="As per ID" required>
+        </div>
+        <div class="field-row">
+          <div class="field">
+            <label for="guestEmail">Email</label>
+            <input type="email" id="guestEmail" required>
+          </div>
+          <div class="field">
+            <label for="guestPhone">Phone</label>
+            <input type="tel" id="guestPhone" placeholder="+91" required>
+          </div>
+        </div>
+
+        <div id="booking-msg" class="form-msg"></div>
+
+        <button type="submit" class="btn btn-primary btn-block" id="booking-submit">Confirm booking</button>
+        <p style="font-size:12.5px;color:var(--ink-soft);margin-top:14px;text-align:center;">
+          Not logged in yet? <a href="login.html" style="color:var(--copper);font-weight:700;">Log in</a> or
+          <a href="signup.html" style="color:var(--copper);font-weight:700;">create an account</a> — we'll bring you right back here.
+        </p>
+      </form>
+    </div>
+
+    <aside class="booking-summary reveal in-view">
+      <div class="jali-texture" style="opacity:0.06;"></div>
+      <div id="summary-room" class="booking-summary-room">
+        <div class="skeleton" style="width:90px;height:90px;"></div>
+        <div style="flex:1;">
+          <div class="skeleton" style="height:16px;width:70%;margin-bottom:8px;"></div>
+          <div class="skeleton" style="height:12px;width:40%;"></div>
+        </div>
+      </div>
+      <div class="summary-line"><span>Rate per night</span><span id="sum-rate">—</span></div>
+      <div class="summary-line"><span>Nights</span><span id="sum-nights">—</span></div>
+      <div class="summary-line"><span>Guests</span><span id="sum-guests">—</span></div>
+      <div class="summary-total"><span>Total</span><span id="sum-total">₹0</span></div>
+    </aside>
+
+  </div>
+</section>
+
+<footer>
+  <div class="container">
+    <div class="footer-bottom" style="border-top:1px solid rgba(243,238,228,0.12);padding-top:26px;">
+      <span>© 2026 Aurelia Resorts. All rights reserved.</span>
+      <span>Built for a college portfolio project.</span>
+    </div>
+  </div>
+</footer>
+
+<script src="js/api.js"></script>
+<script src="js/animations.js"></script>
+<script src="js/booking.js"></script>
+</body>
+</html>

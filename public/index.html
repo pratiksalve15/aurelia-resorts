@@ -1,0 +1,327 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Aurelia Resorts — Boutique Stays Across India</title>
+<meta name="description" content="Hand-carved calm in the heart of the city. Book a room at Aurelia Resorts — heritage-inspired boutique hotels across India.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<nav class="nav">
+  <div class="container nav-inner">
+    <a href="index.html" class="brand">
+      <svg viewBox="0 0 24 24"><path d="M12 2 L12 22 M2 12 L22 12 M5 5 L19 19 M19 5 L5 19" stroke="currentColor" stroke-width="1.3" fill="none"/><circle cx="12" cy="12" r="7" stroke="currentColor" stroke-width="1.3" fill="none"/></svg>
+      Aurelia Resorts
+    </a>
+    <ul class="nav-links">
+      <li><a href="index.html" class="active">Home</a></li>
+      <li><a href="rooms.html">Rooms</a></li>
+      <li><a href="index.html#gallery">Gallery</a></li>
+      <li><a href="index.html#amenities">Amenities</a></li>
+      <li><a href="index.html#contact">Contact</a></li>
+    </ul>
+    <div class="nav-cta">
+      <a href="dashboard.html" data-account-link class="account-link">Log in</a>
+      <a href="rooms.html" class="btn btn-primary" style="padding:11px 22px;">Book a stay</a>
+    </div>
+    <button class="nav-toggle" aria-label="Menu">
+      <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
+    </button>
+  </div>
+</nav>
+
+<!-- HERO -->
+<header class="hero">
+  <div class="hero-media" style="background-image:url('https://images.unsplash.com/photo-1758192838598-a1de4da5dcaf?auto=format&fit=crop&w=2000&q=80');"></div>
+  <div class="hero-scrim"></div>
+  <div class="hero-content">
+    <div class="hero-eyebrow eyebrow">Boutique stays, six cities across India</div>
+    <h1>Latticed light. <br><em>Quiet</em>, well-kept rooms.</h1>
+    <p class="lede">Every Aurelia Resort is built around a hand-carved stone screen — the same one your grandmother's haveli had. Modern comfort, filtered through old craft.</p>
+    <div class="hero-actions">
+      <a href="rooms.html" class="btn btn-primary">Browse rooms</a>
+      <a href="#story" class="btn btn-outline">Our story</a>
+    </div>
+
+    <div class="quick-search">
+      <div class="qs-field">
+        <label for="qs-city">City</label>
+        <select id="qs-city">
+          <option>Jaipur</option>
+          <option>Udaipur</option>
+          <option>Kochi</option>
+          <option>Goa</option>
+        </select>
+      </div>
+      <div class="qs-field">
+        <label for="qs-checkin">Check-in</label>
+        <input type="date" id="qs-checkin">
+      </div>
+      <div class="qs-field">
+        <label for="qs-checkout">Check-out</label>
+        <input type="date" id="qs-checkout">
+      </div>
+      <div class="qs-field">
+        <label for="qs-guests">Guests</label>
+        <select id="qs-guests">
+          <option>1 guest</option>
+          <option selected>2 guests</option>
+          <option>3 guests</option>
+          <option>4 guests</option>
+        </select>
+      </div>
+      <button class="btn btn-dark" id="qs-submit" style="padding:14px 20px;">Check stay</button>
+    </div>
+  </div>
+  <div class="hero-scroll"><span>Scroll</span><div class="line"></div></div>
+</header>
+
+<!-- STORY -->
+<section class="section" id="story">
+  <div class="container story-grid">
+    <div class="story-media reveal jali-frame">
+      <img src="https://images.unsplash.com/photo-1758193783649-13371d7fb8dd?auto=format&fit=crop&w=1200&q=80" alt="Aurelia Resorts lobby with marble and warm light">
+      <div class="story-stat">
+        <span class="num">14</span>
+        <span class="label">Years of craft</span>
+      </div>
+    </div>
+    <div class="story-copy reveal">
+      <div class="eyebrow">Our story</div>
+      <h2>A resort built the way <br>a haveli was — from the inside out.</h2>
+      <p>Aurelia Resorts began in 2011 with a single restored courtyard home in Jaipur. Rather than air-condition away the old architecture, we kept it: thick walls for cool mornings, carved stone jali screens for airflow and shade, and inner courtyards that still catch the evening light the way they did a century ago.</p>
+      <p>Today there are six resorts, each one restored — never rebuilt — in partnership with local stone carvers and woodworkers who still know the old techniques.</p>
+      <div class="story-features">
+        <div class="story-feature">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M4 21V9l8-6 8 6v12M9 21v-7h6v7"/></svg>
+          <div><h4>Restored, not rebuilt</h4><p>Original stonework and courtyards kept intact.</p></div>
+        </div>
+        <div class="story-feature">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M12 21c-4-3-8-6.5-8-11a8 8 0 0 1 16 0c0 4.5-4 8-8 11z"/><circle cx="12" cy="10" r="2.5"/></svg>
+          <div><h4>Six cities</h4><p>Jaipur, Udaipur, Kochi, Goa, Varanasi, Mysuru.</p></div>
+        </div>
+        <div class="story-feature">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M12 2l2.5 6.5L21 9l-5 4.5L17.5 21 12 17l-5.5 4L8 13.5 3 9l6.5-.5z"/></svg>
+          <div><h4>Local craft</h4><p>Every screen hand-carved within 50km of the resort.</p></div>
+        </div>
+        <div class="story-feature">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M3 12h18M12 3v18"/><circle cx="12" cy="12" r="9"/></svg>
+          <div><h4>Quiet by design</h4><p>Thick stone walls mean no traffic noise, ever.</p></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<svg class="jali-divider reveal" viewBox="0 0 1200 64" preserveAspectRatio="none">
+  <path d="M0 32 Q 60 4 120 32 T 240 32 T 360 32 T 480 32 T 600 32 T 720 32 T 840 32 T 960 32 T 1080 32 T 1200 32" />
+  <circle cx="120" cy="32" r="9" /><circle cx="360" cy="32" r="9" /><circle cx="600" cy="32" r="9" /><circle cx="840" cy="32" r="9" /><circle cx="1080" cy="32" r="9" />
+</svg>
+
+<!-- ROOMS PREVIEW -->
+<section class="section section-ivory-dim">
+  <div class="container">
+    <div class="section-head reveal">
+      <div>
+        <div class="eyebrow">Where you'll sleep</div>
+        <h2>Four rooms, one philosophy: <br>let the architecture do the decorating.</h2>
+      </div>
+      <p>Every room looks out onto a courtyard, a pool, or a skyline through a jali screen of its own pattern — no two resorts carved alike.</p>
+    </div>
+    <div class="room-grid reveal-stagger reveal" id="home-room-grid">
+      <!-- Rooms are injected by main.js; skeletons shown first -->
+      <div class="room-card reveal-item"><div class="skeleton" style="height:260px;"></div><div class="room-card-body"><div class="skeleton" style="height:20px;width:60%;margin-bottom:10px;"></div><div class="skeleton" style="height:14px;width:40%;"></div></div></div>
+      <div class="room-card reveal-item"><div class="skeleton" style="height:260px;"></div><div class="room-card-body"><div class="skeleton" style="height:20px;width:60%;margin-bottom:10px;"></div><div class="skeleton" style="height:14px;width:40%;"></div></div></div>
+    </div>
+    <div style="text-align:center;margin-top:50px;">
+      <a href="rooms.html" class="btn btn-dark">View all rooms</a>
+    </div>
+  </div>
+</section>
+
+<!-- GALLERY -->
+<section class="section" id="gallery">
+  <div class="container">
+    <div class="section-head reveal">
+      <div>
+        <div class="eyebrow">Around the resort</div>
+        <h2>A resort that photographs <br>the way it feels.</h2>
+      </div>
+      <p>The courtyard fountain, the rooftop pool, the reading nooks — a few corners worth seeing before you arrive.</p>
+    </div>
+    <div class="gallery-grid reveal">
+      <div class="gallery-item tall">
+        <img src="https://images.unsplash.com/photo-1758448756167-88dc934c58e4?auto=format&fit=crop&w=900&q=80" alt="Rooftop infinity pool at sunset">
+        <div class="gallery-caption"><span>Rooftop pool, Jaipur</span></div>
+      </div>
+      <div class="gallery-item wide">
+        <img src="https://images.unsplash.com/photo-1758193783649-13371d7fb8dd?auto=format&fit=crop&w=1200&q=80" alt="Marble lobby with warm lighting">
+        <div class="gallery-caption"><span>The reception hall</span></div>
+      </div>
+      <div class="gallery-item">
+        <img src="https://images.unsplash.com/photo-1702255489644-392758161f1f?auto=format&fit=crop&w=700&q=80" alt="Courtyard room interior">
+        <div class="gallery-caption"><span>Courtyard Room</span></div>
+      </div>
+      <div class="gallery-item">
+        <img src="https://images.unsplash.com/photo-1755613708939-d572099433ab?auto=format&fit=crop&w=700&q=80" alt="Skyline view from Jali Loft">
+        <div class="gallery-caption"><span>Jali Loft, city view</span></div>
+      </div>
+      <div class="gallery-item wide">
+        <img src="https://images.unsplash.com/photo-1758192838598-a1de4da5dcaf?auto=format&fit=crop&w=1200&q=80" alt="Pool deck with palm trees at dusk">
+        <div class="gallery-caption"><span>Pool deck at dusk</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- AMENITIES -->
+<section class="section section-dark" id="amenities">
+  <div class="container">
+    <div class="section-head reveal">
+      <div>
+        <div class="eyebrow">The essentials</div>
+        <h2>Nothing you'll need <br>to ask twice for.</h2>
+      </div>
+      <p>Small resorts, run properly — every amenity is available at every one of our six locations.</p>
+    </div>
+    <div class="amenity-grid reveal-stagger reveal">
+      <div class="amenity-card reveal-item">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3"><path d="M5 12.5a10 10 0 0 1 14 0M8 16a5.5 5.5 0 0 1 8 0M12 19.5v.01"/></svg>
+        <h4>Free high-speed Wi-Fi</h4>
+        <p>Fibre-backed, in every room and courtyard — no signup forms.</p>
+      </div>
+      <div class="amenity-card reveal-item">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3"><path d="M4 13a8 8 0 0 1 16 0M4 13v6h16v-6M9 21v-4h6v4"/></svg>
+        <h4>Rooftop pool</h4>
+        <p>Open till 11pm, towel service included at every resort.</p>
+      </div>
+      <div class="amenity-card reveal-item">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3"><path d="M3 3v18h18M7 15l4-5 3 3 5-7"/></svg>
+        <h4>Courtyard dining</h4>
+        <p>Regional menus, breakfast included with every booking.</p>
+      </div>
+      <div class="amenity-card reveal-item">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3"><path d="M12 2v4M12 18v4M4.9 4.9l2.8 2.8M16.3 16.3l2.8 2.8M2 12h4M18 12h4M4.9 19.1l2.8-2.8M16.3 7.7l2.8-2.8"/></svg>
+        <h4>Airport pickup</h4>
+        <p>Complimentary for stays of two nights or more.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- TESTIMONIALS -->
+<section class="section">
+  <div class="container">
+    <div class="section-head reveal">
+      <div>
+        <div class="eyebrow">Guest notes</div>
+        <h2>What people tell us <br>on their way out.</h2>
+      </div>
+    </div>
+    <div class="testimonial-track-wrap reveal">
+      <div class="testimonial-track" id="testimonial-track">
+        <div class="testimonial-card">
+          <div class="testimonial-stars">★★★★★</div>
+          <p class="testimonial-quote">"I didn't expect a hotel to make me slow down, but the courtyard did exactly that. Best two nights of the trip."</p>
+          <div class="testimonial-person">
+            <div class="testimonial-avatar">R</div>
+            <div><div class="name">Riya Nair</div><div class="place">Kochi resort · March 2026</div></div>
+          </div>
+        </div>
+        <div class="testimonial-card">
+          <div class="testimonial-stars">★★★★★</div>
+          <p class="testimonial-quote">"The jali screens genuinely change how the light moves through the room over the day. Small detail, huge difference."</p>
+          <div class="testimonial-person">
+            <div class="testimonial-avatar">A</div>
+            <div><div class="name">Arjun Mehta</div><div class="place">Jaipur resort · Jan 2026</div></div>
+          </div>
+        </div>
+        <div class="testimonial-card">
+          <div class="testimonial-stars">★★★★★</div>
+          <p class="testimonial-quote">"Booked the Teak Suite for our anniversary. The private balcony over the pool was worth every rupee."</p>
+          <div class="testimonial-person">
+            <div class="testimonial-avatar">S</div>
+            <div><div class="name">Sana Qureshi</div><div class="place">Goa resort · Feb 2026</div></div>
+          </div>
+        </div>
+        <div class="testimonial-card">
+          <div class="testimonial-stars">★★★★★</div>
+          <p class="testimonial-quote">"Front desk remembered my name from a call two weeks earlier. That kind of thing doesn't happen at big chains."</p>
+          <div class="testimonial-person">
+            <div class="testimonial-avatar">V</div>
+            <div><div class="name">Vikram Rao</div><div class="place">Udaipur resort · Dec 2025</div></div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="testimonial-nav">
+      <button id="t-prev" aria-label="Previous">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M15 18l-6-6 6-6"/></svg>
+      </button>
+      <button id="t-next" aria-label="Next">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M9 18l6-6-6-6"/></svg>
+      </button>
+    </div>
+  </div>
+</section>
+
+<!-- CTA -->
+<section class="cta-band" id="contact">
+  <div class="jali-texture"></div>
+  <div class="container" style="position:relative;">
+    <h2>Ready for the quiet?</h2>
+    <p>Six resorts, four room types each. Real availability, no fake urgency banners.</p>
+    <a href="rooms.html" class="btn btn-dark" style="background:var(--ink);">Check availability</a>
+  </div>
+</section>
+
+<footer>
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <div class="footer-brand">
+          <svg viewBox="0 0 24 24"><path d="M12 2 L12 22 M2 12 L22 12 M5 5 L19 19 M19 5 L5 19" stroke="currentColor" stroke-width="1.3" fill="none"/><circle cx="12" cy="12" r="7" stroke="currentColor" stroke-width="1.3" fill="none"/></svg>
+          Aurelia Resorts
+        </div>
+        <p>Heritage-restored boutique hotels across India. Six resorts, one courtyard philosophy.</p>
+      </div>
+      <div>
+        <h5>Explore</h5>
+        <ul>
+          <li><a href="rooms.html">Rooms</a></li>
+          <li><a href="index.html#gallery">Gallery</a></li>
+          <li><a href="index.html#amenities">Amenities</a></li>
+        </ul>
+      </div>
+      <div>
+        <h5>Account</h5>
+        <ul>
+          <li><a href="login.html">Log in</a></li>
+          <li><a href="signup.html">Create account</a></li>
+          <li><a href="dashboard.html">My bookings</a></li>
+        </ul>
+      </div>
+      <div>
+        <h5>Reach us</h5>
+        <ul>
+          <li>reservations@aurelia-resorts.example</li>
+          <li>+91 98200 00000</li>
+          <li>Six resorts: Jaipur · Udaipur · Kochi · Goa · Varanasi · Mysuru</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 Aurelia Resorts. All rights reserved.</span>
+      <span>Built for a college portfolio project.</span>
+    </div>
+  </div>
+</footer>
+
+<script src="js/api.js"></script>
+<script src="js/animations.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
